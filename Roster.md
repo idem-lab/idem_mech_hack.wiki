@@ -1,12 +1,13 @@
 | driver | documenter | session date |
 | :--- | :--- |:---: |
-| Yuval | Kate | 2026-06-18 |
+| Chitra | August | 2026-06-18 |
 | Kate | Chitra | 2026-07-02 |
-| Chitra | Gerry | 2026-07-16 |
-| Dave | Nick | 2026-07-30 |
-| Saras | Saras | 2026-08-13 |
-| Nick | Dave | 2026-08-27 |
-| John | Yuval | 2026-09-10 |
-| Gerry | John | 2026-09-24 |
+| Dave | Kate | 2026-07-16 |
+| Nick | Dave | 2026-07-30 |
+| John | Nick | 2026-08-13 |
+| Yuval | John | 2026-08-27 |
+| Saras | Yuval | 2026-09-10 |
+| Gerry | Saras | 2026-09-24 |
+| August | Gerry | 2026-10-08 |
 
 order randomly assigned from R/roster-assignment.R
