@@ -1,4 +1,4 @@
-| screen sharer | note taker | session date |
+| driver | documenter | session date |
 | :--- | :--- |:---: |
 | Yuval | Kate | 2026-06-18 |
 | Kate | Chitra | 2026-07-02 |
