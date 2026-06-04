@@ -6,3 +6,6 @@ Welcome to the idem_mech_hack wiki!
 - added r proj
 - added wiki
 - such success
+- initial scripts for population
+
+Next week: make function work sensible and begin simulation adventures.
