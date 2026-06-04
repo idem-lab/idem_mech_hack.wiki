@@ -1,6 +1,6 @@
-| screen sharer | note taker | job done? |
+| screen sharer | note taker | session date |
 | :--- | :--- |:---: |
-| yuval | kate |[ ]|
+| yuval | kate | to be updated |
 | chitra | dave |[ ]|
 | saras | nick |[ ]|
 | john | gerry |[ ]|
