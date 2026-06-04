@@ -13,6 +13,8 @@ Next week:
 - make function work sensible and begin simulation adventures.
 
 meeting notes from Tash (special guest appearance as documenter)
+
+
 GR created a repo (idem_mech_hack) 
 John and Yuval added to the IDEM Git  
 All IDEM added to repo  
