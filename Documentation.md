@@ -8,4 +8,6 @@ Welcome to the idem_mech_hack wiki!
 - such success
 - initial scripts for population
 
-Next week: make function work sensible and begin simulation adventures.
+Next week:
+- resolve branch / merge conflicts that prevent upload of qmd scripts
+- make function work sensible and begin simulation adventures.
