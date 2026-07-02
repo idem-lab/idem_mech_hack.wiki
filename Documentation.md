@@ -77,3 +77,25 @@ test_that("Infection function returns TRUE for infected individual", {
 ```
 round of applause for Chitra's expert driving skills!
 
+# 2026-07-02
+
+Driver: Kate 
+Documenter: Yuval
+
+- Made variables not be hard coded in the function line (line 77, infection_variables)
+- Renamed population_states -> infection_status, and population_over_time -> infection_status_over_time (closing issue #2)
+- Want to resolve the contacts being asymmetric at the moment - discussed different options for creating contact networks and how to use them
+- Currently creating a list of contacts and second contacts based on desired number of total connections (edges) and discard any self-loops (i.e. contacts contacting themselves) - so currently maximum number of total edges (connections) in the whole network is <= n_contact_events. We use a logical vector (keep) to do this.
+- Note that currently we are assuming there can be multiple contacts at the same timestep between two individuals (e.g. i can meet j twice, which would impact the probability of transmission between them). We want to adjust this later.
+- Working on updating the infection_function to read the individual's contacts during the timestep and use this to update the infection status, but first we list each individual's contacts using a for loop over each individual_indices. Then we list the infectious_contacts of the individual's total contacts
+ 
+
+Assumptions made / things to fix:
+- Multiple contacts by the same two people per day are excluded currently, but note this means that we have an upper bound of n_contact_events and it is likely to be lower - we may want to fix this so that we get exactly n_contact_events per timesetep
+- Potentially introduce a different kind of contact network
+- Recreate the contact pairs at every timestep
+
+Next time: first thing is to check that infection_function() works as intended.
+
+Well done Kate!!
+
