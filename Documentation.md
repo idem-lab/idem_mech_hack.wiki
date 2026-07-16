@@ -118,6 +118,6 @@ Next steps:
 - add more detail to transmission dynamics (i.e to take advantage of the agent based model). Could add some kind of waning immunity or fixed period for infection (i.e. something that is specific to an agent based model, so not just leaving rates for compartments etc). Individual immunity dynamics or symptom thresholds. Option for within-host infection level model to represent this.
 - asymptomaticness? Presymptomatic infectivity? 
 
-Nice driving August
+Nice driving August!
 
 
