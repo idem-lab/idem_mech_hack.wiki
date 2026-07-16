@@ -99,3 +99,25 @@ Next time: first thing is to check that infection_function() works as intended.
 
 Well done Kate!!
 
+# 2026-07-16
+
+Driver: August 
+Documenter: Kate
+
+- Discussion as to why we are working inside one giant quarto document; suggest we eventually move functions into own scripts etc
+- checked that last week works; yes it does but it uses the same contact pairs object for each timestep and we want it to be recreated each timestep instead
+- made function (simulate contact pairs) to do that and for loop over this for each time step. Note that this produces a ragged array (different number of contact pairs) so is currently stored in a list. This is now working. 
+- made parameter list at the top of the document to be called in each function; went through and changed parameter calls throughout script and moved several things to the top (e.g. n_time_steps, probability of infection) so that its all nice and accessible
+- deleted old method of generating contact pairs
+- ongoing discussion on how to test (i.e. see if the simulation is doing what we think it is); noting that there is no analytical solution so its difficult to make a test for a vibe check
+- Nick prompted Claude to look at the code we have so far and write some mathematical notation of what we have done. Nick pushed on a separate branch. Turns out Nick didn't pull and used the old code; attempt 2 with updated code; consensus is that it has done a pretty good job with the notation however in the infection_function it appears to have the notation indexing on individual and not contact event (should be based on contact event as there can be multiple contacts between individuals per time step); Nick prompted Claude to update the notation; turns out Claude was right and on L118 we exclude these multiple events but also on L120 the indexing removes the multiple events so there is some redundancy; removed unique call on L118 in favour of keeping L120 and not updating the maths. Wow Claude really showed us. 
+- Current status of model: SI with somewhat dodgy contact matrices
+
+Next steps: 
+- add third compartment(s) for recovered/dead (and associated probabilities)
+- add more detail to transmission dynamics (i.e to take advantage of the agent based model). Could add some kind of waning immunity or fixed period for infection (i.e. something that is specific to an agent based model, so not just leaving rates for compartments etc). Individual immunity dynamics or symptom thresholds. Option for within-host infection level model to represent this.
+- asymptomaticness? Presymptomatic infectivity? 
+
+Nice driving August
+
+
