@@ -120,9 +120,9 @@ Next steps:
 
 Nice driving August!
 
-30th of July 2026.
-Driving seat: N Golding I
-Documentation seat: G. Edward Ryan Snr.
+# 30th of July 2026.
+### Driving seat: N Golding I
+### Documentation seat: G. Edward Ryan Snr.
 
 Musical documentation chairs: G becomes D, D becomes N, N becomes G.
 
