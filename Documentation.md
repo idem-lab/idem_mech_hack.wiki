@@ -120,4 +120,30 @@ Next steps:
 
 Nice driving August!
 
+30th of July 2026.
+Driving seat: N Golding I
+Documentation seat: G. Edward Ryan Snr.
+
+Musical documentation chairs: G becomes D, D becomes N, N becomes G.
+
+Plan for day:
+Discussion?
+Infection status: add 3rd compartment - recovery or death? Recovery. Or back to susceptible?
+Plan: make susceptible again first, then consider recovery.
+
+Begin: Per-timestep probability of leaving infection status.
+ - Implies exponential distribution.
+ - Can only recover if infected.
+ - `recovery_function` written to take in index, prob of recovery, and vector of infection statuses and return the infection status of indexed individual
+- discussion of order of of infection, recovery operations.
+- implemented SIS model. 
+- Note: timestep duration undefined while prob of recovery and infection depend on timestep size. To address this, timestep defined as `dt`, while units defined on contacts, infection, and recovery rates. Need to edit into functions rate-based approach applied to discrete timestep model.
+
+Plan for next time: Dynamic process governing recovery / infection model or whatever we like!
+
+
+Great driving N!
+
+
+
 
