@@ -154,13 +154,13 @@ Plan for the day: 30 mins of review and recap
 
 - Since YB had missed two sessions AH started by reviewing our last two sessions worth of commits.
 - Last session we introduced a Recovery state, or perhaps it could be called a process to get back to S, since there is nothing stopping a person becoming reinfected immediately.
-- The further development of recovering state R will necessitate more restructuring ([#3](url)), and to take advantage of the agent-based model framework, we can allow for individual level variation, historical infections, etc that may influence transitions into and out of states (([#4](url)).
+- The further development of recovering state R will necessitate more restructuring ([#3](https://github.com/idem-lab/idem_mech_hack/issues/3)), and to take advantage of the agent-based model framework, we can allow for individual level variation, historical infections, etc that may influence transitions into and out of states (([#4](https://github.com/idem-lab/idem_mech_hack/issues/4)).
 - Today we will review where we are up to and make some new issues in gh (weaving these in above and below as necessary). 
 - Since August is driving that in lieu of coding that you might wonder what the point of me documenting the session is.
 - We noted points of convergence and divergence between ABM and population SIR type models as a function of the amount of detail we include (as in, our current model would produce results the same as SIS), and once we add detail, under certain parameterisations, over long enough time runs, the results from an ABM should approximate those of an SIR equivalently specified wrt population level details.
-- Noting the evolution of the code, adding an issue ([#5]()) to reorganise the code, perhaps with a script subfolder, possibly separating functions into scripts.  
+- Noting the evolution of the code, adding an issue ([#5](https://github.com/idem-lab/idem_mech_hack/issues/5)) to reorganise the code, perhaps with a script subfolder, possibly separating functions into scripts.  
 
-
+Thanks August for volunteering to lead the review sesh.
 
 
 
