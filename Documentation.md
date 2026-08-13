@@ -121,8 +121,8 @@ Next steps:
 Nice driving August!
 
 # 30th of July 2026.
-### Driving seat: N Golding I
-### Documentation seat: G. Edward Ryan Snr.
+Driving seat: N Golding I
+Documentation seat: G. Edward Ryan Snr.
 
 Musical documentation chairs: G becomes D, D becomes N, N becomes G.
 
@@ -147,8 +147,8 @@ Great driving N!
 
 # 13th of August 2026.
 
-### Driving this review session is August Hao, after Kate narrowly averted a desertion.
-### Documentation seat is David H Duncan
+* Driving this review session is August Hao, after Kate narrowly averted a desertion.
+* Documentation seat is David H Duncan
 
 Plan for the day: 30 mins of review and recap
 
