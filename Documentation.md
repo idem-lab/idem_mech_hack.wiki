@@ -120,7 +120,7 @@ Next steps:
 
 Nice driving August!
 
-# 30th of July 2026.
+# 2026-07-30
 Driving seat: N Golding I
 Documentation seat: G. Edward Ryan Snr.
 
@@ -145,7 +145,7 @@ Plan for next time: Dynamic process governing recovery / infection model or what
 Great driving N!
 
 
-# 13th of August 2026.
+# 2026-08-13
 
 * Driving this review session is August Hao, after Kate narrowly averted a desertion.
 * Documentation seat is David H Duncan
