@@ -171,5 +171,18 @@ Thanks August for volunteering to lead the review sesh.
 Plan for the day: go through issues by order of issue # (last week we only made new issues but no changes to documentation otherwise)
 
 - we picked issue #3 to do, which is to refactor the state storage matrix into another structure that can accommodate more than two states
-- turn the state logical matrix into a state character matrix (??)
-
+- turn the state logical matrix into a duo of objects below - this we discussed extensively
+- split the object that tracks individual through time and the only-current-state individual summary to simulate the next step - this is cross-documented in issue #3
+- we review John's vector IBM code for inspiration
+- listed logger functions to log specific outputs at each sim-time?
+- we pivot to thinking about info-storage efficiency in John's model (meta-pop, life death processes and potentially inf pop), to scope what is transferrable to our ABM (no life death, no meta-pop)
+- we want dataframe with column of infectious status and rows as individuals
+- for a pop-level logger: log number of new infections, fraction of contacts that result in infections (realised infection rates)
+- we implement these data storage changes first before adding another compartment as requested in issue #3
+- John to have a first pass at the code changes
+- infection and recovery functions need not be changed
+- add a logger to the existing dynamics loop
+- create logger data frame before initiating the loop
+- quickly tested that the new structure iterates with existing dynamics loop and the logger spits out prevalence logs
+- prevalence logger works but missing initial prevalence
+- fixed the above
