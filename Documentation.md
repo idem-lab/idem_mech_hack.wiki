@@ -163,4 +163,13 @@ Plan for the day: 30 mins of review and recap
 Thanks August for volunteering to lead the review sesh.
 
 
+# 2026-08-27
+
+* Driving this review session is John Ohiolei.
+* Documentation seat is August Hao
+
+Plan for the day: go through issues by order of issue # (last week we only made new issues but no changes to documentation otherwise)
+
+- we picked issue #3 to do, which is to refactor the state storage matrix into another structure that can accommodate more than two states
+- turn the state logical matrix into a state character matrix (??)
 
