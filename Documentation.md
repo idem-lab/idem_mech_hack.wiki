@@ -186,3 +186,27 @@ Plan for the day: go through issues by order of issue # (last week we only made 
 - quickly tested that the new structure iterates with existing dynamics loop and the logger spits out prevalence logs
 - prevalence logger works but missing initial prevalence
 - fixed the above
+
+# 2026-09-10
+
+* Driving this review session is Yuval Berman.
+* Documentation seat is Nick Golding
+
+Plan for the day: working on issue #3: refactor to include more than two compartments
+
+- Planned architecture:
+  - Discussed ways of encoding the state with multiple logical vectors (infected, susceptibility, etc.)
+  - Decided to instead use a categorical state variable, initially "S" and "I" for susceptible and infected
+- Infection process edits
+  - Discussed different control flow approaches in the infection process, and decided on minimal changes and interpretability over brevity.
+  - Wrote an ad-hoc inline test to confirm behaviour  
+- Recovery process edits
+  - Refactored code to match the pattern in the infection function
+  - Wrote an ad-hoc inline test to confirm behaviour
+- Added issue #7 to create a formal test suite in the future
+- Discussed how much to put in each commit
+  - settled on the switch from logical to character vector in one, leaving the architecture for additional states to later ones
+  - added a second commit to rename the state object to 'compartment for future clarity'
+- Closed issue #3 (via a commit message keyword)
+- Added issue #8 to add a recovered compartment to the model
+- Decided to tackle issue #8 next to reach a (still markovian, compartmental) SIR model, before making it truly agent based (#4)
