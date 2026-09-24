@@ -228,4 +228,4 @@ Apologies: John, Gerry, Dave. Absent without apology: Nick. Oh wait he appeared 
   - Oh no, they are leaving the recovered compartment. We have a bug. We think we are reinfecting R people by accident; not explicit that only I can be infected. Changed if else on line 69-94. 
   - Yay it works
 
-- next week: Decided on an SIRS model for flexibility and in order to ensure we don't return to these logical statements again. Need to add recovered-susceptible probability (waning immunity) and downstream model changes
+- next week: Continue working on issue #8. Implement an SIRS model for flexibility and in order to ensure we don't return to these logical statements again. Need to add recovered-susceptible probability (waning immunity) and downstream model changes
