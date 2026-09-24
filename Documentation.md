@@ -216,8 +216,8 @@ Plan for the day: working on issue #3: refactor to include more than two compart
 * Driving this review session is Saras Windecker.
 * Documentation seat is Kate Senior (taking over from Yuval as he has to leave midway through the meeting)
 
-- apologies: John, Gerry, Dave
-- absent without apology: Nick. Oh wait he appeared 15 minutes into the meeting  
+Apologies: John, Gerry, Dave
+Absent without apology: Nick. Oh wait he appeared 15 minutes into the meeting  
 
 - Started by throwing Saras into the deep end and orientating her in the codebase and exercise etc
 - Exercise for the day is to add a recovered compartment (just recovered for now, will add deaths in later, baby steps)
