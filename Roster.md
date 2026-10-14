@@ -7,7 +7,7 @@
 | August | Dave | 2026-08-13 |
 | John | August | 2026-08-27 |
 | Yuval | Nick | 2026-09-10 |
-| Saras | Yuval | 2026-09-24 |
+| Saras | Kate | 2026-09-24 |
 | Gerry | Saras | 2026-10-15 (delayed due to Kenya travel) |
 | Dave | John | 2026-10-29 |
   
