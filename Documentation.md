@@ -229,3 +229,21 @@ Apologies: John, Gerry, Dave. Absent without apology: Nick. Oh wait he appeared 
   - Yay it works
 
 - next week: Continue working on issue #8. Implement an SIRS model for flexibility and in order to ensure we don't return to these logical statements again. Need to add recovered-susceptible probability (waning immunity) and downstream model changes
+
+## 2026-10-15
+
+* Driving this review session is Gerry Ryan.
+* Documentation seat is Saras Windecker
+
+Apologies: Nick, Dave, John.
+
+- Add documentation to `simulate_contact_pairs()`:
+    - to make column meaning in `contact_pairs_over_time` more clear
+    - to add notes about acceptable bugs that may be reconsidered in the future
+- Add recovered-susceptible pathway, terming it "reversion". new function called `reversion_function()` which at the moment matches the `recovery_function()` except for names. Keeping them as two separate functions despite the similarity is useful to allow for additional specialisation in the future. 
+- ensure someone can't be reinfected if they are newly reverted -- write `previously_susceptible`, `newly_susceptible`, and `currently_susceptible` to ensure order happens in acceptable way 
+- add logger for susceptible state so we can review it
+- we finished edits and have a plot for review
+- we have not robustly investigated the internals or interrogated the output. 
+
+- start next time by interrogating the output of "susceptible". then close issue 8.
