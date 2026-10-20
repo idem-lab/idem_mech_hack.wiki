@@ -9,7 +9,7 @@
 | Yuval | Nick | 2026-09-10 |
 | Saras | Kate | 2026-09-24 |
 | Gerry | Saras | 2026-10-15 (delayed due to Kenya travel) |
-| Dave | John | 2026-10-22 |
-  
+| Dave | John | 2026-10-29 |
+| TBA | TBC | 2026-11-05 |  
 
 order randomly assigned from R/roster-assignment.R but subject to swaps and changes due to availability
