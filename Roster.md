@@ -1,8 +1,8 @@
 | driver | documenter | session date |
 | :--- | :--- |:---: |
-| Nick | Yuval | 2026-11-05 |
+| Nick | Dave | 2026-11-05 |
 | August | Gerry | 2026-11-19 |
-| Kate | Dave | 2026-12-03 |
+| Kate | Yuval | 2026-12-03 |
 | John | August | 2026-12-17 |
 | Yuval | Nick | 2027-01-14 |
 | Saras | Kate | 2027-01-28 |
