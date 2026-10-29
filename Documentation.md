@@ -274,4 +274,4 @@ Activities:
 
 
 Next meeting
-- Play around with Ai stuff
+- Play around with Ai
