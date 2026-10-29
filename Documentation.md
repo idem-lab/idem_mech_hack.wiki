@@ -264,13 +264,13 @@ Other suggestions
 - August made a suggestion regarding the logger and an issue was created by Yuval. See issue #10 
 
 Activities:
-- Nick revised/updated the rooster for the next 8 weeks
+- Nick revised/updated the roster for the next 8 weeks
 - Reviewed Gerry's plot: to ensure that what we see aligns with our expectation e.g. that the number of individuals in the compartments do not change after transision, etc.
 - created in line units checks with error messages to ensure that newly_infected ≤ previousy_susceptible, newly_recovered ≤ previously_infected, and newly_susceptible ≤ previously_recovered
 - created and tracked recovered_after_recoveries 
 - Closed issue 8
 - updated the logger with "inf_inc"
-- Played with some paramters (number of individuals, timestep, etc.,) to check the outcome
+- Played with some parameters (number of individuals, timestep, etc.,) to check the outcome
 
 
 Next meeting
