@@ -260,12 +260,12 @@ His suggestions:
 - Have a think about playing with Ai: for coding, review, inference, etc.
 
 Other suggestions
-- Nick suggested an integration or pertubation test and also suggested we play with it using Ai
+- Nick suggested an integration or perturbation test and also suggested we play with it using Ai
 - August made a suggestion regarding the logger and an issue was created by Yuval. See issue #10 
 
 Activities:
 - Nick revised/updated the roster for the next 8 weeks
-- Reviewed Gerry's plot: to ensure that what we see aligns with our expectation e.g. that the number of individuals in the compartments do not change after transision, etc.
+- Reviewed Gerry's plot: to ensure that what we see aligns with our expectation e.g. that the number of individuals in the compartments do not change after transition, etc.
 - created in line units checks with error messages to ensure that newly_infected ≤ previousy_susceptible, newly_recovered ≤ previously_infected, and newly_susceptible ≤ previously_recovered
 - created and tracked recovered_after_recoveries 
 - Closed issue 8
