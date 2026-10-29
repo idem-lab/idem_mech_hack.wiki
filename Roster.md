@@ -1,15 +1,12 @@
 | driver | documenter | session date |
 | :--- | :--- |:---: |
-| Chitra | August | 2026-06-18 |
-| Kate | Yuval | 2026-07-02 |
-| August | Kate | 2026-07-16 |
-| Nick | Gerry | 2026-07-30 |
-| August | Dave | 2026-08-13 |
-| John | August | 2026-08-27 |
-| Yuval | Nick | 2026-09-10 |
-| Saras | Kate | 2026-09-24 |
-| Gerry | Saras | 2026-10-15 (delayed due to Kenya travel) |
-| Dave | John | 2026-10-29 |
-| TBA | TBC | 2026-11-05 |  
+| Nick | Yuval | 2026-11-05 |
+| August | Gerry | 2026-11-19 |
+| Kate | Dave | 2026-12-03 |
+| John | August | 2026-12-17 |
+| Yuval | Nick | 2027-01-14 |
+| Saras | Kate | 2027-01-28 |
+| Gerry | Saras | 2027-02-11 |
+| Dave | John | 2027-02-25 |
 
-order randomly assigned from R/roster-assignment.R but subject to swaps and changes due to availability
+Order initially randomly generated but rejigged to drop Chitra for the next round and remove duplicate roles
