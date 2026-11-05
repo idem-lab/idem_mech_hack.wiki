@@ -6,7 +6,7 @@ Gezza doccing
 
 Also present: Katie, Sazza, Gus, Bermo.
 
-## New style of Agentic programming.
+## New era of Agentic programming.
 
 - Goldie splits the difference to have claude code and RStudio working literally and figuratively side by side.
 - Saras wonders why her mac is a sonofabitch
@@ -28,4 +28,5 @@ Also present: Katie, Sazza, Gus, Bermo.
 - ordered agent to flag future issue around assigning time since infection in individuals infected in t0
 - Final manual review or pr, merge
 
+## Next week
 - Continue working on issue #11 next week. And carve a "little bit of time" for discussion about using agentic coding in collaborative group projects. See yas then bozos
