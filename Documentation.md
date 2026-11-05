@@ -275,3 +275,8 @@ Activities:
 
 Next meeting
 - Play around with Ai
+
+
+# 20261105
+
+This page is too long, see <Documentation Nouveaux>
