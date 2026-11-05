@@ -26,4 +26,6 @@ Also present: Katie, Sazza, Gus, Bermo.
 - code run in rstudio and found issue
 - agent then fixed issue
 - ordered agent to flag future issue around assigning time since infection in individuals infected in t0
-- 
+- Final manual review or pr, merge
+
+- Continue working on issue #11 next week. And carve a "little bit of time" for discussion about using agentic coding in collaborative group projects. See yas then bozos
