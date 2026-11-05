@@ -279,4 +279,4 @@ Next meeting
 
 # 20261105
 
-This page is too long, see <Documentation Nouveaux>
+This page is too long, see [Documentation Nouveaux](https://github.com/idem-lab/idem_mech_hack/wiki/Documentation-Nouveaux)
