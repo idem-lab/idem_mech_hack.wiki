@@ -34,6 +34,10 @@ Also present: Katie, Sazza, Gus, Bermo.
 
 # 20261119
 
+Driving: August
+Documenting: DHD
+Present: NS, SW, YB, NG
+
 We attempt to regroup amidst Gerry's mic drop, and noting that although the notes above suggest we continue working on issue #11. The agents have been instructed to prioritise issue #13 uber alle.
 
 What value of the Readme in this agentic era? Well, humans still exist too, but NG suggests that the AGENTS and CLAUDE be explicitly instructed to pay attention to its content.  I.e., AGENTS read Readme,  and you, Claude, read the instructions to the AGENTS.
