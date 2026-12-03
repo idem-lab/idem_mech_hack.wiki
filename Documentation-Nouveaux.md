@@ -68,4 +68,25 @@ Merging
 Complete discussion about reviewing code that Claude / an agent writes. Today we were editing rules and text, but sometimes eyeballing the text or code is not enough so what about when you need to see the outputs that the changed code generates before accepting the PR.  So what might be sensible options for different types / scales of change.
 
 
+# 20261203
 
+Driving: Kate
+Documenting: Yuval
+Present: AH, SW, NG, DD
+
+Reviewed last time's work: peer-reviewing edited code on GitHub (by the AI). Discussion mostly continued about how to approach and best practices for developing code with AI agents.
+
+Is it worth code-reviewing on GitHub or locally and then doing a new push? There are different approaches within the team. Nick only wants to check at the very end (i.e. at the PR) rather than at every commit. Also discussed the right amounts of documentation.
+
+Addressing issue #13 (moving away from qmd). Initially asked Claude to plan how it would move away from qmd. Team read through plan and agreed it looks good enough, had some minor comments (different colour palette, admin folder for roster assignment, and keep the qmd as a short archived report), in one pull request. We reviewed it's actions on the first step and then let it go ahead and implement the other 6. 
+
+Useful tips: /rc to remote control the session from the Claude app or phone, /btw to ask side question while Claude is working.
+
+Claude made some nice changes so we asked it to draft a PR, which Kate quickly skimmed before committing and pushing the PR (https://github.com/idem-lab/idem_mech_hack/pull/15). 
+
+Saras then opened the PR so we can review it together. Nick pulled the code to make sure it can run - it ran and all tests passed. Same for Kate.
+
+Saras created a new issue to set up continuous integration (issue #16). Adjusted roster to allow for John's paternity leave.
+
+## Next time
+Review the PR together to make sure we're happy with it and can merge it. When we get towards the end of this 8-week block (end of Feb) we can review and decide what we want to do in the next block.
